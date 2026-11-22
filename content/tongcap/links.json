@@ -100,5 +100,33 @@
     "support": {
       "github_pages_url": "https://philab-apps.github.io/tongcap/it/support/"
     }
+  },
+  {
+    "language": "pt-BR",
+    "app_store_locale": "pt-BR",
+    "privacy": {
+      "github_pages_url": "https://philab-apps.github.io/tongcap/pt-BR/privacy/"
+    }
+  },
+  {
+    "language": "pt-PT",
+    "app_store_locale": "pt-PT",
+    "privacy": {
+      "github_pages_url": "https://philab-apps.github.io/tongcap/pt-PT/privacy/"
+    }
+  },
+  {
+    "language": "nl",
+    "app_store_locale": "nl-NL",
+    "privacy": {
+      "github_pages_url": "https://philab-apps.github.io/tongcap/nl/privacy/"
+    }
+  },
+  {
+    "language": "pl",
+    "app_store_locale": "pl",
+    "privacy": {
+      "github_pages_url": "https://philab-apps.github.io/tongcap/pl/privacy/"
+    }
   }
 ]

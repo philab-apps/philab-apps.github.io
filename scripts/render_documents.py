@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://philab-apps.github.io'
 LANGUAGES = {'ko': '한국어', 'en': 'English', 'ja': '日本語', 'es': 'Español', 'de': 'Deutsch', 'fr': 'Français', 'it': 'Italiano', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
+# 처리방침만 있는 언어(소개·지원 쪽은 아직 없음) — 소개·지원 링크는 영어 쪽으로 보낸다
+POLICY_ONLY = {'pt-BR': 'Português (Brasil)', 'pt-PT': 'Português (Portugal)', 'nl': 'Nederlands', 'pl': 'Polski'}
+DOC_LANGUAGES = {**LANGUAGES, **POLICY_ONLY}
 LABELS = {
     'ko': ('개인정보 처리방침', '지원', '이 페이지의 내용', '본문으로 바로가기', '맨 위로', '필랩'),
     'en': ('Privacy Policy', 'Support', 'On this page', 'Skip to content', 'Back to top', 'Philab'),
@@ -20,11 +23,15 @@ LABELS = {
     'de': ('Datenschutzerklärung', 'Support', 'Auf dieser Seite', 'Zum Inhalt springen', 'Nach oben', 'Philab'),
     'fr': ('Politique de confidentialité', 'Assistance', 'Sur cette page', 'Aller au contenu', 'Haut de page', 'Philab'),
     'it': ('Informativa sulla privacy', 'Assistenza', 'In questa pagina', 'Vai al contenuto', 'Torna su', 'Philab'),
+    'pt-BR': ('Política de Privacidade', 'Suporte', 'Nesta página', 'Ir para o conteúdo', 'Voltar ao topo', 'Philab'),
+    'pt-PT': ('Política de Privacidade', 'Suporte', 'Nesta página', 'Saltar para o conteúdo', 'Voltar ao topo', 'Philab'),
+    'nl': ('Privacybeleid', 'Support', 'Op deze pagina', 'Naar de inhoud', 'Terug naar boven', 'Philab'),
+    'pl': ('Polityka prywatności', 'Pomoc', 'Na tej stronie', 'Przejdź do treści', 'Wróć na górę', 'Philab'),
 }
 
 
 def product_path(lang):
-    return '/tongcap/' + ('' if lang == 'en' else lang + '/')
+    return '/tongcap/' + ('' if lang == 'en' or lang in POLICY_ONLY else lang + '/')
 
 
 def document_path(lang, kind):
@@ -40,9 +47,10 @@ def render(doc):
     title = e(doc['title'])
     home = '/' if lang == 'ko' else '/en/'
     description = doc['blocks'][1 if kind == 'privacy' else 0]['text']
-    alternate = '\n'.join(f'<link rel="alternate" hreflang="{code}" href="{SITE}{document_path(code, kind)}">' for code in LANGUAGES)
-    language_links = '\n'.join(f'<li><a href="{document_path(code, kind)}" lang="{code}" hreflang="{code}"' + (' aria-current="page"' if code == lang else '') + f'>{label}</a></li>' for code, label in LANGUAGES.items())
-    tabs = ''.join(f'<a href="{document_path(lang, value)}"' + (' aria-current="page"' if value == kind else '') + f'>{label}</a>' for value, label in [('privacy', policy), ('support', support)])
+    kind_langs = DOC_LANGUAGES if kind == 'privacy' else LANGUAGES
+    alternate = '\n'.join(f'<link rel="alternate" hreflang="{code}" href="{SITE}{document_path(code, kind)}">' for code in kind_langs)
+    language_links = '\n'.join(f'<li><a href="{document_path(code, kind)}" lang="{code}" hreflang="{code}"' + (' aria-current="page"' if code == lang else '') + f'>{label}</a></li>' for code, label in kind_langs.items())
+    tabs = ''.join(f'<a href="{document_path(lang, value)}"' + (' aria-current="page"' if value == kind else '') + f'>{label}</a>' for value, label in [('privacy', policy), ('support', support)] if lang in LANGUAGES or value == 'privacy')
     toc = []
     body = []
     in_list = False
@@ -102,7 +110,7 @@ def render(doc):
 <header class="top wrap">
 <a class="mark" href="{home}" aria-label="Philab"><span class="mark-symbol" aria-hidden="true"><i></i><i></i><i></i></span>philab<span class="brand-dot">.</span></a>
 <nav aria-label="Tongcap"><a href="{product_path(lang)}">Tongcap <span aria-hidden="true">↗</span></a></nav>
-<details class="lang"><summary>{LANGUAGES[lang]}</summary><ul>{language_links}</ul></details>
+<details class="lang"><summary>{DOC_LANGUAGES[lang]}</summary><ul>{language_links}</ul></details>
 </header>
 <main id="main" class="wrap doc-main">
 <div class="doc-hero" id="top">
@@ -154,14 +162,18 @@ def policy_blocks(tongcap, lang):
 def main():
     path = ROOT / 'content/tongcap/documents.json'
     documents = json.loads(path.read_text())
-    if '--from-md' in sys.argv:  # --from-md <Tongcap 저장소>: 처리방침 아홉 블록과 해시를 원문에서 다시 만든다
+    if '--from-md' in sys.argv:
+        have = {(d['lang'], d['kind']) for d in documents}
+        for lang in POLICY_ONLY:  # 새 처리방침 전용 언어는 빈 틀부터 — 블록·해시는 아래에서 원문으로 채운다
+            if (lang, 'privacy') not in have:
+                documents.append({'lang': lang, 'kind': 'privacy', 'title': (Path(sys.argv[sys.argv.index('--from-md') + 1]).expanduser() / f'App/Resources/{lang}.lproj/PrivacyPolicy.md').read_text(encoding='utf-8').split('\n')[0][2:], 'source': f'App/Resources/{lang}.lproj/PrivacyPolicy.md', 'captured_on': '2026-11-22', 'path': document_path(lang, 'privacy'), 'blocks': [], 'source_text_sha256': ''})  # --from-md <Tongcap 저장소>: 처리방침 아홉 블록과 해시를 원문에서 다시 만든다
         for d in documents:
             if d['kind'] == 'privacy':
                 d['blocks'] = policy_blocks(sys.argv[sys.argv.index('--from-md') + 1], d['lang'])
                 d['source_text_sha256'] = hashlib.sha256('\n'.join(b['text'] for b in d['blocks']).encode()).hexdigest()
         path.write_text(json.dumps(documents, ensure_ascii=False, indent=2) + '\n')
-    expected = {(lang, kind) for lang in LANGUAGES for kind in ('privacy', 'support')}
-    assert len(documents) == 18 and {(d['lang'], d['kind']) for d in documents} == expected
+    expected = {(lang, kind) for lang in LANGUAGES for kind in ('privacy', 'support')} | {(lang, 'privacy') for lang in POLICY_ONLY}
+    assert len(documents) == 22 and {(d['lang'], d['kind']) for d in documents} == expected
     errors = []
     for doc in documents:
         # 원문 해시에는 시행일과 문단 순서가 포함된다. source는 앱 원문 또는 이전 Notion 문서다.
@@ -179,7 +191,7 @@ def main():
             target.write_text(rendered)
     if errors:
         sys.exit('\n'.join(errors))
-    print('18 documents: ' + ('up to date; original-text hashes verified' if '--check' in sys.argv else 'rendered'))
+    print('22 documents: ' + ('up to date; original-text hashes verified' if '--check' in sys.argv else 'rendered'))
 
 
 if __name__ == '__main__':

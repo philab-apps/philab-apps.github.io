@@ -10,7 +10,7 @@
   밖     <script> 0 · 바깥 <link>·그림 0 · 외부 글꼴·분석(googleapis·googletagmanager 등) 0
   메일   제품·홈은 문의 mailto 하나, 문서는 원문의 문의·관련 기관 메일 보존 · 개인 이름 0
   언어   <html lang> · hreflang 대체 링크가 서로 짝(자기 자신 포함·x-default) · 언어 고르기 링크가 그 언어 페이지로
-  원문   처리방침 아홉 블록 = 앱 원문 App/Resources/<언어>.lproj/PrivacyPolicy.md(다르면 render_documents.py --from-md 안내)
+  원문   처리방침 열셋 블록 = 앱 원문 App/Resources/<언어>.lproj/PrivacyPolicy.md(다르면 render_documents.py --from-md 안내)
   Tongcap  이름·부제 = docs/스토어-문구.md · 처리방침 링크 = links.json의 이전 후 URL(앱 소스는 이전 전·후 주소 허용) · 앱 ID = docs/출시-신고값.md
 시작할 때 자가점검: 사이트 사본을 일부러 깨뜨려(고정본 아홉 + 앱 원문 한 줄 다른 것) 규칙마다 실패가 나는지 본다.
 """
@@ -34,6 +34,8 @@ from render_documents import md_blocks  # noqa: E402
 SITE = 'https://philab-apps.github.io'
 MAIL = 'philab.help@gmail.com'
 LANGS = ['ko', 'en', 'es', 'de', 'fr', 'it', 'ja', 'zh-Hans', 'zh-Hant']
+POLICY_ONLY = ['pt-BR', 'pt-PT', 'nl', 'pl']  # 처리방침 페이지만 있는 언어(소개·지원 없음)
+DOC_LANGS = LANGS + POLICY_ONLY
 STORE_LOC = {'ko': 'ko', 'en': 'en-US', 'es': 'es-ES', 'de': 'de-DE', 'fr': 'fr-FR', 'it': 'it', 'ja': 'ja', 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant'}
 POLICY_LABEL = {'ko': '개인정보 처리방침', 'en': 'Privacy Policy', 'es': 'Política de privacidad',
                 'de': 'Datenschutzerklärung', 'fr': 'Politique de confidentialité', 'it': 'Informativa sulla privacy',
@@ -117,10 +119,10 @@ def load_truth(tongcap):
 
     swift = read('Packages/TallShotCore/Sources/TallShotCore/PolicyPage.swift')
     addresses = re.findall(r'case \.(\w+): "(https://philab-apps\.github\.io/tongcap/[^\"]+)"', swift)
-    case_lang = {'zhHans': 'zh-Hans', 'zhHant': 'zh-Hant'}
+    case_lang = {'zhHans': 'zh-Hans', 'zhHant': 'zh-Hant', 'ptBR': 'pt-BR', 'ptPT': 'pt-PT'}
     policy = {case_lang.get(c, c): address for c, address in addresses}
-    if set(policy) != set(LANGS):
-        sys.exit(f'실패: PolicyPage.swift 에서 처리방침 주소 아홉을 못 읽음(읽은 것 {sorted(policy)})')
+    if set(policy) != set(DOC_LANGS):
+        sys.exit(f'실패: PolicyPage.swift 에서 처리방침 주소 열셋을 못 읽음(읽은 것 {sorted(policy)})')
 
     md = read('docs/스토어-문구.md')
     store = {}
@@ -135,7 +137,7 @@ def load_truth(tongcap):
     m = re.search(r'\|\s*앱 Apple ID\s*\|\s*`(\d+)`', read('docs/출시-신고값.md'))
     if not m:
         sys.exit('실패: 출시-신고값.md 에서 앱 Apple ID 를 못 읽음')
-    md = {lang: md_blocks(read(f'App/Resources/{lang}.lproj/PrivacyPolicy.md')) for lang in LANGS}
+    md = {lang: md_blocks(read(f'App/Resources/{lang}.lproj/PrivacyPolicy.md')) for lang in DOC_LANGS}
     return policy, store, m.group(1), md
 
 
@@ -181,9 +183,9 @@ def check_static(root, truth):
     migration = {d['language']: d for d in migrations}
     document_by_url = {SITE + d['path']: d for d in documents}
     required_docs = {SITE + '/tongcap/' + ('' if lang == 'en' else lang + '/') + kind + '/'
-                     for lang in LANGS for kind in ('privacy', 'support')}
-    if set(document_by_url) != required_docs or len(documents) != 18:
-        err.append('지원·정책 원문은 9개 언어 × 2종류여야 한다')
+                     for lang in LANGS for kind in ('privacy', 'support')} | {SITE + f'/tongcap/{lang}/privacy/' for lang in POLICY_ONLY}
+    if set(document_by_url) != required_docs or len(documents) != 22:
+        err.append('지원·정책 원문은 9개 언어 × 2종류 + 처리방침 전용 4개 언어여야 한다')
     for d in documents:
         digest = hashlib.sha256('\n'.join(b['text'] for b in d['blocks']).encode()).hexdigest()
         if digest != d['source_text_sha256']:
@@ -196,7 +198,7 @@ def check_static(root, truth):
             err.append(f'{d["path"]}: 이전 URL 목록과 원문 출처 불일치')
         if SITE + d['path'] not in pages:
             err.append(f'{d["path"]}: 이전 문서 없음')
-    for lang in LANGS:
+    for lang in DOC_LANGS:
         if policy[lang] not in migration[lang]['privacy'].values():
             err.append(f'{lang}: 앱의 처리방침 URL이 이전 전·후 주소에 없음')
 
@@ -223,8 +225,8 @@ def check_static(root, truth):
             if m.group(0) != MAIL and not (original_policy and m.group(0) == 'googlekrsupport@google.com'):
                 err.append(f'{f}: 다른 메일 주소 {m.group(0)}')
     # 하한 — 0장 읽고 통과하지 않게
-    if len(pages) < 29:
-        err.append(f'페이지가 {len(pages)}장뿐(하한 29)')
+    if len(pages) < 33:
+        err.append(f'페이지가 {len(pages)}장뿐(하한 33)')
     # sitemap.xml — 사이트 안 주소만, 실제 있는 쪽만(로컬 서버가 200 을 주는 쪽)
     locs = re.findall(r'<loc>([^<]*)</loc>', texts.get('sitemap.xml', ''))
     if not locs:
@@ -240,8 +242,8 @@ def check_static(root, truth):
         nodes = list(doc.all())
         htm = next((n for n in nodes if n.tag == 'html'), None)
         lang = htm.attrs.get('lang') if htm else None
-        if lang not in LANGS:
-            E(f'<html lang> 이 {lang!r} — {LANGS} 중 하나여야')
+        if lang not in DOC_LANGS:
+            E(f'<html lang> 이 {lang!r} — {DOC_LANGS} 중 하나여야')
             continue
         # 밖
         for n in nodes:
@@ -334,7 +336,8 @@ def check_static(root, truth):
             actual_links = [n.attrs['href'] for parent in source_nodes for n in parent.all() if n.tag == 'a']
             if actual_links != source_links:
                 E('원문 본문 링크 불일치')
-            expected_alts = {h: SITE + '/tongcap/' + ('' if h == 'en' else h + '/') + source['kind'] + '/' for h in LANGS}
+            expected_alts = {h: SITE + '/tongcap/' + ('' if h == 'en' else h + '/') + source['kind'] + '/'
+                             for h in (DOC_LANGS if source['kind'] == 'privacy' else LANGS)}
             if {h: u for h, u in alt_of.items() if h != 'x-default'} != expected_alts:
                 E('문서의 언어 메뉴는 같은 종류의 문서로 연결해야 한다')
         elif url in {SITE + '/tongcap/' + ('' if code == 'en' else code + '/') for code in LANGS}:

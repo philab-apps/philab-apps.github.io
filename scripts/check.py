@@ -428,7 +428,7 @@ FIXTURES = [  # (파일, 바꿀 글, 새 글, 나와야 할 오류 낱말)
     ('app-ads.txt', 'DIRECT', 'RESELLER', 'app-ads.txt'),
     ('sitemap.xml', '/tongcap/it/privacy/', '/tongcap/it/nowhere/', 'sitemap.xml'),
     ('docs/메모.md', None, '# 내부 메모', '사이트 파일 아님'),
-    ('tongcap/ko/privacy/index.html', '시행일: 2026년 11월 18일', '시행일: 2026년 11월 17일', '원문 내용 불일치'),
+    ('tongcap/ko/privacy/index.html', '시행일: 2026년 11월 23일', '시행일: 2026년 11월 22일', '원문 내용 불일치'),
     ('tongcap/support/index.html', 'Tap &quot;Restore Purchases&quot; in Settings.', 'Tap Settings.', '원문 내용 불일치'),
 ]
 

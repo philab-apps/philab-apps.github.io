@@ -6,17 +6,17 @@
     "source": "App/Resources/de.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/de/privacy/",
-    "source_text_sha256": "c283abe5af1a19c95e14868e530a6695e44a791bfa0a7289303eb7a5e63b2468",
+    "source_text_sha256": "7e9bdc1734f2a28e75ab19a4a6039690069ea0f5d94b1611634f344aad44c0d0",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Gültig ab: 18. November 2026",
-        "html": "Gültig ab: 18. November 2026"
+        "text": "Gültig ab: 23. November 2026",
+        "html": "Gültig ab: 23. November 2026"
       },
       {
         "type": "paragraph",
-        "text": "Was sich geändert hat (die vorherige Fassung galt ab 11. November 2026): Wir haben Anzeigen mit Belohnung (Google AdMob) hinzugefügt. Nur wenn Sie nach Verbrauch Ihrer kostenlosen Testexporte auf „Werbung ansehen und exportieren“ tippen, erhalten Google, das die Anzeige ausspielt, und die Werbepartner, mit denen Google zusammenarbeitet, Informationen über Ihr Gerät; vor dem Tippen wird für Anzeigen nichts gesendet. Die Erfassung von Nutzungsstatistiken ist pausiert, solange Sie eine Anzeige ansehen. Die Ursache, die einer fehlgeschlagenen Aufnahme in den Nutzungsstatistiken beigefügt wird, ist jetzt detaillierter (die Phase, die Art des Fehlers und sein Code). In den Einstellungen gibt es jetzt eine E-Mail „Problem melden“. Außerdem haben wir geändert, wie wir Sie über Änderungen an den gesendeten Daten informieren: Wir aktualisieren zuerst diese Erklärung und weisen in den Update-Hinweisen der App darauf hin (Abschnitte 1–9 und 12).",
-        "html": "Was sich geändert hat (die vorherige Fassung galt ab 11. November 2026): Wir haben Anzeigen mit Belohnung (Google AdMob) hinzugefügt. Nur wenn Sie nach Verbrauch Ihrer kostenlosen Testexporte auf „Werbung ansehen und exportieren“ tippen, erhalten Google, das die Anzeige ausspielt, und die Werbepartner, mit denen Google zusammenarbeitet, Informationen über Ihr Gerät; vor dem Tippen wird für Anzeigen nichts gesendet. Die Erfassung von Nutzungsstatistiken ist pausiert, solange Sie eine Anzeige ansehen. Die Ursache, die einer fehlgeschlagenen Aufnahme in den Nutzungsstatistiken beigefügt wird, ist jetzt detaillierter (die Phase, die Art des Fehlers und sein Code). In den Einstellungen gibt es jetzt eine E-Mail „Problem melden“. Außerdem haben wir geändert, wie wir Sie über Änderungen an den gesendeten Daten informieren: Wir aktualisieren zuerst diese Erklärung und weisen in den Update-Hinweisen der App darauf hin (Abschnitte 1–9 und 12)."
+        "text": "Was sich geändert hat (die vorherige Fassung galt ab 18. November 2026): Auf dem iPad kannst du das Ergebnis jetzt in eine andere App ziehen; deshalb hält „der Abschluss eines Exports“ in den Nutzungsstatistiken dieses Ziehen als einen weiteren Wert fest (Abschnitt 1). Für Nutzer in Brasilien haben wir Hinweise zum brasilianischen Datenschutzgesetz (LGPD) in der brasilianisch-portugiesischen und der englischen Fassung ergänzt (Abschnitt 11).",
+        "html": "Was sich geändert hat (die vorherige Fassung galt ab 18. November 2026): Auf dem iPad kannst du das Ergebnis jetzt in eine andere App ziehen; deshalb hält „der Abschluss eines Exports“ in den Nutzungsstatistiken dieses Ziehen als einen weiteren Wert fest (Abschnitt 1). Für Nutzer in Brasilien haben wir Hinweise zum brasilianischen Datenschutzgesetz (LGPD) in der brasilianisch-portugiesischen und der englischen Fassung ergänzt (Abschnitt 11)."
       },
       {
         "type": "paragraph",
@@ -958,17 +958,17 @@
     "source": "App/Resources/en.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/privacy/",
-    "source_text_sha256": "bbc7b909a83ef3dd5021102291583f4f915f37d273e341a31bc4958e9ffd82ad",
+    "source_text_sha256": "ff201a8c213d5568a336b20220d85ea0d4cafc6728f81db345128d2b47f76e22",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Effective date: November 18, 2026",
-        "html": "Effective date: November 18, 2026"
+        "text": "Effective date: November 23, 2026",
+        "html": "Effective date: November 23, 2026"
       },
       {
         "type": "paragraph",
-        "text": "What changed (previous version effective November 11, 2026): we added rewarded ads (Google AdMob). Only if you tap \"Watch Ad to Export\" after using up your free trials do Google, which shows the ad, and the ad partners Google works with receive information about your device; nothing is sent for ads before you tap. Usage statistics collection is paused while you watch an ad. The cause attached to a failed capture in usage statistics is now more detailed (the stage, the kind of error and its code). Settings now has a \"Report a problem\" email. And we changed how we tell you about changes to what is sent: we first update this policy and say so in the app's update notes (Sections 1–9 and 12).",
-        "html": "What changed (previous version effective November 11, 2026): we added rewarded ads (Google AdMob). Only if you tap &quot;Watch Ad to Export&quot; after using up your free trials do Google, which shows the ad, and the ad partners Google works with receive information about your device; nothing is sent for ads before you tap. Usage statistics collection is paused while you watch an ad. The cause attached to a failed capture in usage statistics is now more detailed (the stage, the kind of error and its code). Settings now has a &quot;Report a problem&quot; email. And we changed how we tell you about changes to what is sent: we first update this policy and say so in the app&#x27;s update notes (Sections 1–9 and 12)."
+        "text": "What changed (previous version effective November 18, 2026): On iPad you can now drag the result into another app, so \"an export finishing\" in usage statistics also records that drag as one more value (Section 1). We added information about Brazil's data protection law (LGPD) for users in Brazil (Section 11).",
+        "html": "What changed (previous version effective November 18, 2026): On iPad you can now drag the result into another app, so &quot;an export finishing&quot; in usage statistics also records that drag as one more value (Section 1). We added information about Brazil&#x27;s data protection law (LGPD) for users in Brazil (Section 11)."
       },
       {
         "type": "paragraph",
@@ -1952,17 +1952,17 @@
     "source": "App/Resources/es.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/es/privacy/",
-    "source_text_sha256": "eb7d1c2c401a7f479677a312ef61048f038cd1e4ff043e54a1ef922112475c9d",
+    "source_text_sha256": "f69010f9d3a55658b5089ddebab95cb5f2f40c414d447b7f668f3508091eb2e3",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Fecha de entrada en vigor: 18 de noviembre de 2026",
-        "html": "Fecha de entrada en vigor: 18 de noviembre de 2026"
+        "text": "Fecha de entrada en vigor: 23 de noviembre de 2026",
+        "html": "Fecha de entrada en vigor: 23 de noviembre de 2026"
       },
       {
         "type": "paragraph",
-        "text": "Qué ha cambiado (versión anterior en vigor desde el 11 de noviembre de 2026): añadimos anuncios con recompensa (Google AdMob). Solo si tocas “Ver anuncio y exportar” después de agotar tus pruebas gratuitas, Google, que muestra el anuncio, y los socios publicitarios con los que trabaja Google reciben información de tu dispositivo; antes de que toques no se envía nada para los anuncios. La recogida de estadísticas de uso se detiene mientras ves un anuncio. La causa que se adjunta en las estadísticas de uso a una captura fallida es ahora más detallada (la fase, el tipo de error y su código). Ajustes tiene ahora un correo “Informar de un problema”. Y hemos cambiado cómo te avisamos de los cambios en lo que se envía: primero actualizamos esta política y lo indicamos en las notas de actualización de la app (apartados 1 a 9 y 12).",
-        "html": "Qué ha cambiado (versión anterior en vigor desde el 11 de noviembre de 2026): añadimos anuncios con recompensa (Google AdMob). Solo si tocas “Ver anuncio y exportar” después de agotar tus pruebas gratuitas, Google, que muestra el anuncio, y los socios publicitarios con los que trabaja Google reciben información de tu dispositivo; antes de que toques no se envía nada para los anuncios. La recogida de estadísticas de uso se detiene mientras ves un anuncio. La causa que se adjunta en las estadísticas de uso a una captura fallida es ahora más detallada (la fase, el tipo de error y su código). Ajustes tiene ahora un correo “Informar de un problema”. Y hemos cambiado cómo te avisamos de los cambios en lo que se envía: primero actualizamos esta política y lo indicamos en las notas de actualización de la app (apartados 1 a 9 y 12)."
+        "text": "Qué ha cambiado (versión anterior en vigor desde el 18 de noviembre de 2026): En el iPad ahora puedes arrastrar el resultado a otra app; por eso “que termina una exportación” en las estadísticas de uso también registra ese arrastre, como un valor más (sección 1). Para los usuarios en Brasil, hemos añadido información sobre la ley brasileña de protección de datos (LGPD) en las versiones en portugués de Brasil y en inglés (sección 11).",
+        "html": "Qué ha cambiado (versión anterior en vigor desde el 18 de noviembre de 2026): En el iPad ahora puedes arrastrar el resultado a otra app; por eso “que termina una exportación” en las estadísticas de uso también registra ese arrastre, como un valor más (sección 1). Para los usuarios en Brasil, hemos añadido información sobre la ley brasileña de protección de datos (LGPD) en las versiones en portugués de Brasil y en inglés (sección 11)."
       },
       {
         "type": "paragraph",
@@ -2911,17 +2911,17 @@
     "source": "App/Resources/fr.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/fr/privacy/",
-    "source_text_sha256": "c319e55f885d3da09c9a27d8c5468a27eefa72352cec0be2a1c5296e31cac96c",
+    "source_text_sha256": "87ff81e86d4120a113412bcc99da307f685bb5cc5a4f85eb9dc53638443f5c97",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Date d’entrée en vigueur : 18 novembre 2026",
-        "html": "Date d’entrée en vigueur : 18 novembre 2026"
+        "text": "Date d’entrée en vigueur : 23 novembre 2026",
+        "html": "Date d’entrée en vigueur : 23 novembre 2026"
       },
       {
         "type": "paragraph",
-        "text": "Ce qui a changé (version précédente en vigueur le 11 novembre 2026) : nous avons ajouté des publicités avec récompense (Google AdMob). Ce n’est que si vous touchez « Regarder une pub pour exporter » après avoir utilisé vos essais gratuits que Google, qui diffuse la publicité, et les partenaires publicitaires avec lesquels Google travaille reçoivent des informations sur votre appareil ; rien n’est envoyé pour les publicités avant que vous ne touchiez ce bouton. La collecte des statistiques d’utilisation est suspendue pendant que vous regardez une publicité. La cause associée à une capture échouée dans les statistiques d’utilisation est désormais plus détaillée (l’étape, le type d’erreur et son code). Les Réglages comportent désormais un e-mail « Signaler un problème ». Et nous avons changé la façon de vous informer des modifications de ce qui est envoyé : nous mettons d’abord à jour la présente politique, puis nous le signalons dans les notes de mise à jour de l’app (sections 1 à 9 et 12).",
-        "html": "Ce qui a changé (version précédente en vigueur le 11 novembre 2026) : nous avons ajouté des publicités avec récompense (Google AdMob). Ce n’est que si vous touchez « Regarder une pub pour exporter » après avoir utilisé vos essais gratuits que Google, qui diffuse la publicité, et les partenaires publicitaires avec lesquels Google travaille reçoivent des informations sur votre appareil ; rien n’est envoyé pour les publicités avant que vous ne touchiez ce bouton. La collecte des statistiques d’utilisation est suspendue pendant que vous regardez une publicité. La cause associée à une capture échouée dans les statistiques d’utilisation est désormais plus détaillée (l’étape, le type d’erreur et son code). Les Réglages comportent désormais un e-mail « Signaler un problème ». Et nous avons changé la façon de vous informer des modifications de ce qui est envoyé : nous mettons d’abord à jour la présente politique, puis nous le signalons dans les notes de mise à jour de l’app (sections 1 à 9 et 12)."
+        "text": "Ce qui a changé (version précédente en vigueur le 18 novembre 2026) : Sur iPad, vous pouvez désormais faire glisser le résultat vers une autre app ; c’est pourquoi « la fin d’un export » dans les statistiques d’utilisation indique aussi ce glissement, comme une valeur de plus (section 1). Nous avons ajouté, pour les utilisateurs au Brésil, des informations sur la loi brésilienne de protection des données (LGPD) dans les versions en portugais du Brésil et en anglais (section 11).",
+        "html": "Ce qui a changé (version précédente en vigueur le 18 novembre 2026) : Sur iPad, vous pouvez désormais faire glisser le résultat vers une autre app ; c’est pourquoi « la fin d’un export » dans les statistiques d’utilisation indique aussi ce glissement, comme une valeur de plus (section 1). Nous avons ajouté, pour les utilisateurs au Brésil, des informations sur la loi brésilienne de protection des données (LGPD) dans les versions en portugais du Brésil et en anglais (section 11)."
       },
       {
         "type": "paragraph",
@@ -3863,17 +3863,17 @@
     "source": "App/Resources/it.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/it/privacy/",
-    "source_text_sha256": "9634cb5b8bed74a2248798867aa4ba39761eb4779dd94a4f5398a7fd4cf2fadc",
+    "source_text_sha256": "2e0ff5adc69af549d0a25899b158f3975b0b93cdb089607aafc94db85ca38113",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Data di entrata in vigore: 18 novembre 2026",
-        "html": "Data di entrata in vigore: 18 novembre 2026"
+        "text": "Data di entrata in vigore: 23 novembre 2026",
+        "html": "Data di entrata in vigore: 23 novembre 2026"
       },
       {
         "type": "paragraph",
-        "text": "Cosa è cambiato (versione precedente in vigore dall'11 novembre 2026): abbiamo aggiunto gli annunci con ricompensa (Google AdMob). Solo se tocchi «Guarda un annuncio ed esporta» dopo aver esaurito le prove gratuite, Google, che mostra l'annuncio, e i partner pubblicitari con cui collabora Google ricevono informazioni sul tuo dispositivo; prima del tocco non viene inviato nulla per gli annunci. La raccolta delle statistiche di utilizzo è sospesa mentre guardi un annuncio. La causa associata a un'acquisizione non riuscita nelle statistiche di utilizzo è ora più dettagliata (la fase, il tipo di errore e il suo codice). In Impostazioni è ora presente un'email «Segnala un problema». Inoltre abbiamo cambiato il modo in cui ti informiamo delle modifiche a ciò che viene inviato: prima aggiorniamo questa informativa e lo comunichiamo anche nelle note di aggiornamento dell'app (sezioni 1–9 e 12).",
-        "html": "Cosa è cambiato (versione precedente in vigore dall&#x27;11 novembre 2026): abbiamo aggiunto gli annunci con ricompensa (Google AdMob). Solo se tocchi «Guarda un annuncio ed esporta» dopo aver esaurito le prove gratuite, Google, che mostra l&#x27;annuncio, e i partner pubblicitari con cui collabora Google ricevono informazioni sul tuo dispositivo; prima del tocco non viene inviato nulla per gli annunci. La raccolta delle statistiche di utilizzo è sospesa mentre guardi un annuncio. La causa associata a un&#x27;acquisizione non riuscita nelle statistiche di utilizzo è ora più dettagliata (la fase, il tipo di errore e il suo codice). In Impostazioni è ora presente un&#x27;email «Segnala un problema». Inoltre abbiamo cambiato il modo in cui ti informiamo delle modifiche a ciò che viene inviato: prima aggiorniamo questa informativa e lo comunichiamo anche nelle note di aggiornamento dell&#x27;app (sezioni 1–9 e 12)."
+        "text": "Cosa è cambiato (versione precedente in vigore dal 18 novembre 2026): Su iPad ora puoi trascinare il risultato in un’altra app; per questo “il termine di un’esportazione” nelle statistiche d’uso indica anche questo trascinamento, come un valore in più (sezione 1). Per gli utenti in Brasile abbiamo aggiunto informazioni sulla legge brasiliana sulla protezione dei dati (LGPD) nelle versioni in portoghese del Brasile e in inglese (sezione 11).",
+        "html": "Cosa è cambiato (versione precedente in vigore dal 18 novembre 2026): Su iPad ora puoi trascinare il risultato in un’altra app; per questo “il termine di un’esportazione” nelle statistiche d’uso indica anche questo trascinamento, come un valore in più (sezione 1). Per gli utenti in Brasile abbiamo aggiunto informazioni sulla legge brasiliana sulla protezione dei dati (LGPD) nelle versioni in portoghese del Brasile e in inglese (sezione 11)."
       },
       {
         "type": "paragraph",
@@ -4815,17 +4815,17 @@
     "source": "App/Resources/ja.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/ja/privacy/",
-    "source_text_sha256": "de629c47d58ed70bdde80e7408eeed4a0cf6cccdef6ec8381eaf61d2b568c44b",
+    "source_text_sha256": "968bc5dc65722626af11c0e644799f8616517a7736b16b0eba3e08f4a401124d",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "施行日: 2026年11月18日",
-        "html": "施行日: 2026年11月18日"
+        "text": "施行日: 2026年11月23日",
+        "html": "施行日: 2026年11月23日"
       },
       {
         "type": "paragraph",
-        "text": "変更内容（前の版の施行日 2026年11月11日）: リワード広告（Google AdMob）を追加しました。無料体験を使い切ったあとに「広告を見て書き出す」を押した場合にだけ、広告を表示する Google と、Google と連携する広告パートナーが端末の情報を受け取ります。押す前には広告のために何も送りません。広告を見ている間は、利用状況の統計の収集を止めます。利用状況の統計でキャプチャの失敗に付ける原因を、より詳しくしました（どの段階か、エラーの種類とそのコード）。設定に「問題を報告」のメールを加えました。また、送る情報が変わるときのお知らせ方法を変えました。先にこのポリシーを更新し、アプリのアップデート情報に記載します（第 1〜9 項と第 12 項）。",
-        "html": "変更内容（前の版の施行日 2026年11月11日）: リワード広告（Google AdMob）を追加しました。無料体験を使い切ったあとに「広告を見て書き出す」を押した場合にだけ、広告を表示する Google と、Google と連携する広告パートナーが端末の情報を受け取ります。押す前には広告のために何も送りません。広告を見ている間は、利用状況の統計の収集を止めます。利用状況の統計でキャプチャの失敗に付ける原因を、より詳しくしました（どの段階か、エラーの種類とそのコード）。設定に「問題を報告」のメールを加えました。また、送る情報が変わるときのお知らせ方法を変えました。先にこのポリシーを更新し、アプリのアップデート情報に記載します（第 1〜9 項と第 12 項）。"
+        "text": "変更内容（前の版の施行日 2026年11月18日）: iPad で結果を他のアプリにドラッグして渡せるようになったため、利用統計の「書き出しの完了」に、そのドラッグを示す値が 1 つ加わりました（第 1 項）。ブラジルの利用者向けに、ブラジル一般データ保護法（LGPD）に関する案内をポルトガル語（ブラジル）版と英語版に追加しました（第 11 項）。",
+        "html": "変更内容（前の版の施行日 2026年11月18日）: iPad で結果を他のアプリにドラッグして渡せるようになったため、利用統計の「書き出しの完了」に、そのドラッグを示す値が 1 つ加わりました（第 1 項）。ブラジルの利用者向けに、ブラジル一般データ保護法（LGPD）に関する案内をポルトガル語（ブラジル）版と英語版に追加しました（第 11 項）。"
       },
       {
         "type": "paragraph",
@@ -5864,17 +5864,17 @@
     "source": "App/Resources/ko.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/ko/privacy/",
-    "source_text_sha256": "319613ae1c5b5242a9fa6479568233c28abb4daefe307ac23b9b6cde88a52dc1",
+    "source_text_sha256": "adcce815d7069c9f36fd4b2b7171c775237a86c5e3801fd9a73015df35d5822e",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "시행일: 2026년 11월 18일",
-        "html": "시행일: 2026년 11월 18일"
+        "text": "시행일: 2026년 11월 23일",
+        "html": "시행일: 2026년 11월 23일"
       },
       {
         "type": "paragraph",
-        "text": "바뀐 내용(이전 판 시행일 2026년 11월 11일): 보상형 광고(Google AdMob)를 더했습니다. 무료 체험을 다 쓴 뒤 \"광고 보고 내보내기\" 를 누르신 경우에만 광고를 보여 주는 Google 과 Google 이 함께하는 광고 파트너가 기기 정보를 받으며, 누르기 전에는 광고 쪽으로 아무것도 보내지 않습니다. 광고를 보시는 동안에는 사용 통계 수집을 멈춥니다. 캡쳐가 실패했을 때 사용 통계에 붙이는 원인을 더 자세히 했습니다(단계·오류 종류와 번호). 설정에 \"문제 신고\" 메일을 더했습니다. 보내는 것이 바뀔 때 알리는 방법을 \"방침을 먼저 고치고 앱 업데이트 안내에 적는 것\" 으로 고쳤습니다(§1·§2·§3·§4·§5·§6·§7·§8·§9·§12).",
-        "html": "바뀐 내용(이전 판 시행일 2026년 11월 11일): 보상형 광고(Google AdMob)를 더했습니다. 무료 체험을 다 쓴 뒤 &quot;광고 보고 내보내기&quot; 를 누르신 경우에만 광고를 보여 주는 Google 과 Google 이 함께하는 광고 파트너가 기기 정보를 받으며, 누르기 전에는 광고 쪽으로 아무것도 보내지 않습니다. 광고를 보시는 동안에는 사용 통계 수집을 멈춥니다. 캡쳐가 실패했을 때 사용 통계에 붙이는 원인을 더 자세히 했습니다(단계·오류 종류와 번호). 설정에 &quot;문제 신고&quot; 메일을 더했습니다. 보내는 것이 바뀔 때 알리는 방법을 &quot;방침을 먼저 고치고 앱 업데이트 안내에 적는 것&quot; 으로 고쳤습니다(§1·§2·§3·§4·§5·§6·§7·§8·§9·§12)."
+        "text": "바뀐 내용(이전 판 시행일 2026년 11월 18일): iPad 에서 결과를 다른 앱으로 끌어 놓을 수 있게 되어, 사용 통계의 \"내보내기를 마친 것\" 에 끌어 놓기가 한 값으로 더해졌습니다(§1). 브라질 이용자를 위해 브라질 개인정보법(LGPD) 안내를 포르투갈어(브라질)·영어 판에 더했습니다(§11).",
+        "html": "바뀐 내용(이전 판 시행일 2026년 11월 18일): iPad 에서 결과를 다른 앱으로 끌어 놓을 수 있게 되어, 사용 통계의 &quot;내보내기를 마친 것&quot; 에 끌어 놓기가 한 값으로 더해졌습니다(§1). 브라질 이용자를 위해 브라질 개인정보법(LGPD) 안내를 포르투갈어(브라질)·영어 판에 더했습니다(§11)."
       },
       {
         "type": "paragraph",
@@ -6813,17 +6813,17 @@
     "source": "App/Resources/zh-Hans.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/zh-Hans/privacy/",
-    "source_text_sha256": "c772b0576c7135a031e602df37d3d4f83ac67c1f37a369e245fe927dc13ea73f",
+    "source_text_sha256": "4f640c76288a06b32729614ffcc7f6277303faa07cf83947e11c69bbbcf7a68b",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "生效日期：2026年11月18日",
-        "html": "生效日期：2026年11月18日"
+        "text": "生效日期：2026年11月23日",
+        "html": "生效日期：2026年11月23日"
       },
       {
         "type": "paragraph",
-        "text": "变更内容（上一版生效日期 2026年11月11日）：新增了激励广告（Google AdMob）。只有在你用完免费试用后点按“观看广告并导出”时，展示广告的 Google 及与 Google 合作的广告合作伙伴才会收到设备信息；点按之前不会为广告发送任何内容。观看广告期间，会暂停收集使用统计。使用统计中附在截取失败上的原因更详细了（所处阶段、错误的种类及其代码）。设置中新增了“报告问题”邮件。同时，我们改变了告知发送内容变化的方式：先更新本政策，并在 App 的更新说明中写明（第 1 至 9 条和第 12 条）。",
-        "html": "变更内容（上一版生效日期 2026年11月11日）：新增了激励广告（Google AdMob）。只有在你用完免费试用后点按“观看广告并导出”时，展示广告的 Google 及与 Google 合作的广告合作伙伴才会收到设备信息；点按之前不会为广告发送任何内容。观看广告期间，会暂停收集使用统计。使用统计中附在截取失败上的原因更详细了（所处阶段、错误的种类及其代码）。设置中新增了“报告问题”邮件。同时，我们改变了告知发送内容变化的方式：先更新本政策，并在 App 的更新说明中写明（第 1 至 9 条和第 12 条）。"
+        "text": "变更内容（上一版生效日期 2026年11月18日）：现在可以在 iPad 上把结果拖放到其他 App，因此使用统计中的“完成导出”会多记录一个“拖放”值（第 1 节）。我们为巴西用户在葡萄牙语（巴西）版和英文版中新增了巴西《通用数据保护法》（LGPD）的说明（第 11 节）。",
+        "html": "变更内容（上一版生效日期 2026年11月18日）：现在可以在 iPad 上把结果拖放到其他 App，因此使用统计中的“完成导出”会多记录一个“拖放”值（第 1 节）。我们为巴西用户在葡萄牙语（巴西）版和英文版中新增了巴西《通用数据保护法》（LGPD）的说明（第 11 节）。"
       },
       {
         "type": "paragraph",
@@ -7772,17 +7772,17 @@
     "source": "App/Resources/zh-Hant.lproj/PrivacyPolicy.md",
     "captured_on": "2026-11-20",
     "path": "/tongcap/zh-Hant/privacy/",
-    "source_text_sha256": "1908c76fd4f0a32808f8cba36250cbc300d193bde3ce938103cef5a776c2eee3",
+    "source_text_sha256": "c5e84c70d216ec11b105f0bf890f6b613df7edd98ae2834432b58d978fbb67e0",
     "blocks": [
       {
         "type": "paragraph",
-        "text": "生效日期：2026年11月18日",
-        "html": "生效日期：2026年11月18日"
+        "text": "生效日期：2026年11月23日",
+        "html": "生效日期：2026年11月23日"
       },
       {
         "type": "paragraph",
-        "text": "變更內容（上一版生效日期 2026年11月11日）：新增了獎勵廣告（Google AdMob）。只有在您用完免費試用後點選「觀看廣告並輸出」時，顯示廣告的 Google 及與 Google 合作的廣告合作夥伴才會收到裝置資訊；點選之前不會為廣告傳送任何內容。觀看廣告期間，會暫停收集使用統計。使用統計中附在截取失敗上的原因更詳細了（所處階段、錯誤的種類及其代碼）。設定中新增了「回報問題」郵件。同時，我們改變了告知傳送內容變動的方式：先更新本政策，並在 App 的更新說明中寫明（第 1 至 9 條與第 12 條）。",
-        "html": "變更內容（上一版生效日期 2026年11月11日）：新增了獎勵廣告（Google AdMob）。只有在您用完免費試用後點選「觀看廣告並輸出」時，顯示廣告的 Google 及與 Google 合作的廣告合作夥伴才會收到裝置資訊；點選之前不會為廣告傳送任何內容。觀看廣告期間，會暫停收集使用統計。使用統計中附在截取失敗上的原因更詳細了（所處階段、錯誤的種類及其代碼）。設定中新增了「回報問題」郵件。同時，我們改變了告知傳送內容變動的方式：先更新本政策，並在 App 的更新說明中寫明（第 1 至 9 條與第 12 條）。"
+        "text": "變更內容（上一版生效日期 2026年11月18日）：現在可以在 iPad 上把結果拖移到其他 App，因此使用統計中的「完成輸出」會多記錄一個「拖移」值（第 1 節）。我們為巴西使用者在葡萄牙文（巴西）版與英文版中新增了巴西《一般資料保護法》（LGPD）的說明（第 11 節）。",
+        "html": "變更內容（上一版生效日期 2026年11月18日）：現在可以在 iPad 上把結果拖移到其他 App，因此使用統計中的「完成輸出」會多記錄一個「拖移」值（第 1 節）。我們為巴西使用者在葡萄牙文（巴西）版與英文版中新增了巴西《一般資料保護法》（LGPD）的說明（第 11 節）。"
       },
       {
         "type": "paragraph",
@@ -8729,13 +8729,13 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Em vigor desde: 18 de novembro de 2026",
-        "html": "Em vigor desde: 18 de novembro de 2026"
+        "text": "Em vigor desde: 23 de novembro de 2026",
+        "html": "Em vigor desde: 23 de novembro de 2026"
       },
       {
         "type": "paragraph",
-        "text": "O que mudou (a versão anterior estava em vigor desde 11 de novembro de 2026): adicionamos anúncios com recompensa (Google AdMob). Somente se você tocar em “Ver Anúncio e Exportar” depois de usar todos os seus testes grátis, o Google, que exibe o anúncio, e os parceiros de publicidade com quem o Google trabalha recebem informações sobre o seu dispositivo; nada é enviado para fins de publicidade antes do toque. A coleta de estatísticas de uso é pausada enquanto você assiste a um anúncio. A causa anexada a uma captura com falha nas estatísticas de uso ficou mais detalhada (a etapa, o tipo de erro e o código). Os Ajustes agora têm um e-mail de “Comunicar Anúncio”. E mudamos a forma de avisar sobre alterações no que é enviado: primeiro atualizamos esta política e depois informamos isso nas notas de atualização do app (Seções 1 a 9 e 12).",
-        "html": "O que mudou (a versão anterior estava em vigor desde 11 de novembro de 2026): adicionamos anúncios com recompensa (Google AdMob). Somente se você tocar em “Ver Anúncio e Exportar” depois de usar todos os seus testes grátis, o Google, que exibe o anúncio, e os parceiros de publicidade com quem o Google trabalha recebem informações sobre o seu dispositivo; nada é enviado para fins de publicidade antes do toque. A coleta de estatísticas de uso é pausada enquanto você assiste a um anúncio. A causa anexada a uma captura com falha nas estatísticas de uso ficou mais detalhada (a etapa, o tipo de erro e o código). Os Ajustes agora têm um e-mail de “Comunicar Anúncio”. E mudamos a forma de avisar sobre alterações no que é enviado: primeiro atualizamos esta política e depois informamos isso nas notas de atualização do app (Seções 1 a 9 e 12)."
+        "text": "O que mudou (a versão anterior estava em vigor desde 18 de novembro de 2026): No iPad, é possível arrastar o resultado para outro app; por isso, “o fim de uma exportação” nas estatísticas de uso passou a indicar também esse arraste (Seção 1). Adicionamos informações sobre a LGPD, a lei brasileira de proteção de dados (Seção 11).",
+        "html": "O que mudou (a versão anterior estava em vigor desde 18 de novembro de 2026): No iPad, é possível arrastar o resultado para outro app; por isso, “o fim de uma exportação” nas estatísticas de uso passou a indicar também esse arraste (Seção 1). Adicionamos informações sobre a LGPD, a lei brasileira de proteção de dados (Seção 11)."
       },
       {
         "type": "paragraph",
@@ -9648,7 +9648,7 @@
         "html": "Se esta política mudar, primeiro atualizamos a política no seu endereço web público e depois incluímos a alteração na próxima atualização do app. As alterações e a nova data de vigência são indicadas no início da política, e as alterações valem a partir dessa data. Se o que enviamos para fora do seu dispositivo (estatísticas de uso e anúncios) mudar, inclusive o que é enviado, por quê, quem recebe, por quanto tempo é guardado ou como recusar, ou se passarmos a enviar mais, primeiro atualizamos esta política e depois também informamos isso nas notas dessa atualização do app. Em recursos que exigem um toque seu para serem usados, como os anúncios, nada é enviado para esse recurso antes do toque."
       }
     ],
-    "source_text_sha256": "0d916526c06fff279d2a3ecc4c2fc01abc299c039cbf420792a493d63bbd7e90"
+    "source_text_sha256": "0088ae80e09fecbdca46a19009c1872e69f072e1b4f1360b9e3fb96a04e0346a"
   },
   {
     "lang": "pt-PT",
@@ -9660,13 +9660,13 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Em vigor desde: 18 de novembro de 2026",
-        "html": "Em vigor desde: 18 de novembro de 2026"
+        "text": "Em vigor desde: 23 de novembro de 2026",
+        "html": "Em vigor desde: 23 de novembro de 2026"
       },
       {
         "type": "paragraph",
-        "text": "O que mudou (a versão anterior estava em vigor desde 11 de novembro de 2026): adicionamos anúncios com recompensa (Google AdMob). Apenas se tocar em “Ver anúncio e exportar” depois de esgotar as suas utilizações gratuitas, a Google, que apresenta o anúncio, e os parceiros de publicidade com quem a Google trabalha recebem informações sobre o seu dispositivo; nada é enviado para fins de publicidade antes do toque. A recolha de estatísticas de utilização é pausada enquanto vê um anúncio. A causa anexada a uma captura com falha nas estatísticas de utilização ficou mais detalhada (a etapa, o tipo de erro e o código). As Definições agora têm um e-mail de “Comunicar anúncio”. E mudamos a forma de avisar sobre alterações no que é enviado: primeiro atualizamos esta política e depois informamos isso nas notas de atualização da app (Secções 1 a 9 e 12).",
-        "html": "O que mudou (a versão anterior estava em vigor desde 11 de novembro de 2026): adicionamos anúncios com recompensa (Google AdMob). Apenas se tocar em “Ver anúncio e exportar” depois de esgotar as suas utilizações gratuitas, a Google, que apresenta o anúncio, e os parceiros de publicidade com quem a Google trabalha recebem informações sobre o seu dispositivo; nada é enviado para fins de publicidade antes do toque. A recolha de estatísticas de utilização é pausada enquanto vê um anúncio. A causa anexada a uma captura com falha nas estatísticas de utilização ficou mais detalhada (a etapa, o tipo de erro e o código). As Definições agora têm um e-mail de “Comunicar anúncio”. E mudamos a forma de avisar sobre alterações no que é enviado: primeiro atualizamos esta política e depois informamos isso nas notas de atualização da app (Secções 1 a 9 e 12)."
+        "text": "O que mudou (a versão anterior estava em vigor desde 18 de novembro de 2026): No iPad, é possível arrastar o resultado para outra app; por isso, «o fim de uma exportação» nas estatísticas de utilização passou a indicar também esse arrasto (Secção 1). Adicionámos informações sobre a LGPD, a lei brasileira de proteção de dados, para utilizadores no Brasil, na versão em português do Brasil e na versão em inglês (Secção 11).",
+        "html": "O que mudou (a versão anterior estava em vigor desde 18 de novembro de 2026): No iPad, é possível arrastar o resultado para outra app; por isso, «o fim de uma exportação» nas estatísticas de utilização passou a indicar também esse arrasto (Secção 1). Adicionámos informações sobre a LGPD, a lei brasileira de proteção de dados, para utilizadores no Brasil, na versão em português do Brasil e na versão em inglês (Secção 11)."
       },
       {
         "type": "paragraph",
@@ -10539,7 +10539,7 @@
         "html": "Se esta política mudar, primeiro atualizamos a política no seu endereço web público e depois incluímos a alteração na próxima atualização da app. As alterações e a nova data de entrada em vigor são indicadas no início da política, e as alterações valem a partir dessa data. Se o que enviamos para fora do seu dispositivo (estatísticas de utilização e anúncios) mudar, inclusive o que é enviado, porquê, quem recebe, por quanto tempo é guardado ou como recusar, ou se passarmos a enviar mais, primeiro atualizamos esta política e depois também informamos isso nas notas dessa atualização da app. Em funcionalidades que exigem um toque seu para serem usadas, como os anúncios, nada é enviado para essa funcionalidade antes do toque."
       }
     ],
-    "source_text_sha256": "dbc052fcd74cdf39deb6086a8e0fbc1c7e97a2c95b11d82a072b89bd8b527e88"
+    "source_text_sha256": "6749b412688860f51b2492d8390fdeb48382bfb90aa210c70047481dc62d8cc4"
   },
   {
     "lang": "nl",
@@ -10551,13 +10551,13 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Geldig vanaf: 18 november 2026",
-        "html": "Geldig vanaf: 18 november 2026"
+        "text": "Geldig vanaf: 23 november 2026",
+        "html": "Geldig vanaf: 23 november 2026"
       },
       {
         "type": "paragraph",
-        "text": "Wat er is gewijzigd (de vorige versie gold vanaf 11 november 2026): we hebben beloningsreclame (Google AdMob) toegevoegd. Alleen als u nadat u uw gratis proeven hebt opgebruikt op ‘Bekijk reclame en exporteer’ tikt, ontvangen Google, dat de reclame toont, en de reclamepartners met wie Google samenwerkt informatie over uw apparaat; voordat u tikt, wordt er voor reclame niets verstuurd. Het verzamelen van gebruiksstatistieken wordt gepauzeerd terwijl u reclame bekijkt. De oorzaak die in de gebruiksstatistieken aan een mislukte opname wordt toegevoegd, is nu gedetailleerder (de fase, het soort fout en de foutcode). In Instellingen vindt u nu een e-mail ‘Meld probleem’. En we hebben veranderd hoe we u informeren over wijzigingen in wat er wordt verstuurd: we passen eerst dit beleid aan en vermelden dat in de updateopmerkingen van de app (paragraaf 1 t/m 9 en 12).",
-        "html": "Wat er is gewijzigd (de vorige versie gold vanaf 11 november 2026): we hebben beloningsreclame (Google AdMob) toegevoegd. Alleen als u nadat u uw gratis proeven hebt opgebruikt op ‘Bekijk reclame en exporteer’ tikt, ontvangen Google, dat de reclame toont, en de reclamepartners met wie Google samenwerkt informatie over uw apparaat; voordat u tikt, wordt er voor reclame niets verstuurd. Het verzamelen van gebruiksstatistieken wordt gepauzeerd terwijl u reclame bekijkt. De oorzaak die in de gebruiksstatistieken aan een mislukte opname wordt toegevoegd, is nu gedetailleerder (de fase, het soort fout en de foutcode). In Instellingen vindt u nu een e-mail ‘Meld probleem’. En we hebben veranderd hoe we u informeren over wijzigingen in wat er wordt verstuurd: we passen eerst dit beleid aan en vermelden dat in de updateopmerkingen van de app (paragraaf 1 t/m 9 en 12)."
+        "text": "Wat er is gewijzigd (de vorige versie gold vanaf 18 november 2026): Op de iPad kun je het resultaat nu naar een andere app slepen; daarom legt “het voltooien van een export” in de gebruiksstatistieken ook dit slepen vast, als één waarde extra (sectie 1). Voor gebruikers in Brazilië hebben we informatie over de Braziliaanse gegevensbeschermingswet (LGPD) toegevoegd aan de Braziliaans-Portugese en de Engelse versie (sectie 11).",
+        "html": "Wat er is gewijzigd (de vorige versie gold vanaf 18 november 2026): Op de iPad kun je het resultaat nu naar een andere app slepen; daarom legt “het voltooien van een export” in de gebruiksstatistieken ook dit slepen vast, als één waarde extra (sectie 1). Voor gebruikers in Brazilië hebben we informatie over de Braziliaanse gegevensbeschermingswet (LGPD) toegevoegd aan de Braziliaans-Portugese en de Engelse versie (sectie 11)."
       },
       {
         "type": "paragraph",
@@ -11430,7 +11430,7 @@
         "html": "Als dit beleid verandert, werken we eerst het beleid bij op het openbare webadres en nemen we de wijziging daarna op in de volgende app-update. De wijzigingen en de nieuwe ingangsdatum staan bovenaan het beleid, en de wijzigingen gelden vanaf die datum. Als wat we van uw apparaat versturen (gebruiksstatistieken en reclame) verandert, onder meer wat er wordt verstuurd, waarom, wie het ontvangt, hoe lang het wordt bewaard of hoe u het kunt weigeren, of als we meer gaan versturen, werken we eerst dit beleid bij en vermelden we dat daarna ook in de opmerkingen bij die app-update. Bij functies die u moet aantikken om ze te gebruiken, zoals reclame, wordt voor die functie niets verstuurd voordat u tikt."
       }
     ],
-    "source_text_sha256": "2f0315b4753fed407eefb7f7b9139dba636db65be0c8dd2a851ea89c1817596e"
+    "source_text_sha256": "16d8c033f2028c42caa390fbfe540af3166b1124f715f01477eaaef57d5732f9"
   },
   {
     "lang": "pl",
@@ -11442,13 +11442,13 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Data wejścia w życie: 18 listopada 2026 r.",
-        "html": "Data wejścia w życie: 18 listopada 2026 r."
+        "text": "Data wejścia w życie: 23 listopada 2026 r.",
+        "html": "Data wejścia w życie: 23 listopada 2026 r."
       },
       {
         "type": "paragraph",
-        "text": "Co się zmieniło (poprzednia wersja obowiązywała od 11 listopada 2026 r.): dodano reklamy z nagrodą (Google AdMob). Dopiero gdy po wykorzystaniu darmowych prób dotkniesz „Obejrzyj reklamę i eksportuj”, Google, który wyświetla reklamę, oraz partnerzy reklamowi, z którymi współpracuje Google, otrzymują informacje o urządzeniu; przed dotknięciem nic nie jest wysyłane w związku z reklamami. Gdy oglądasz reklamę, zbieranie statystyk użycia jest wstrzymane. Doprecyzowano przyczynę dołączaną do statystyk użycia, gdy zrzut się nie powiedzie (etap, rodzaj błędu i numer). W Ustawieniach dodano wiadomość „Zgłoś problem”. Sposób informowania o zmianach w tym, co jest wysyłane, poprawiono na „najpierw zmieniamy politykę, a potem opisujemy to w informacjach o aktualizacji aplikacji” (§1, §2, §3, §4, §5, §6, §7, §8, §9, §12).",
-        "html": "Co się zmieniło (poprzednia wersja obowiązywała od 11 listopada 2026 r.): dodano reklamy z nagrodą (Google AdMob). Dopiero gdy po wykorzystaniu darmowych prób dotkniesz „Obejrzyj reklamę i eksportuj”, Google, który wyświetla reklamę, oraz partnerzy reklamowi, z którymi współpracuje Google, otrzymują informacje o urządzeniu; przed dotknięciem nic nie jest wysyłane w związku z reklamami. Gdy oglądasz reklamę, zbieranie statystyk użycia jest wstrzymane. Doprecyzowano przyczynę dołączaną do statystyk użycia, gdy zrzut się nie powiedzie (etap, rodzaj błędu i numer). W Ustawieniach dodano wiadomość „Zgłoś problem”. Sposób informowania o zmianach w tym, co jest wysyłane, poprawiono na „najpierw zmieniamy politykę, a potem opisujemy to w informacjach o aktualizacji aplikacji” (§1, §2, §3, §4, §5, §6, §7, §8, §9, §12)."
+        "text": "Co się zmieniło (poprzednia wersja obowiązywała od 18 listopada 2026 r.): Na iPadzie można teraz przeciągnąć wynik do innej aplikacji; dlatego „zakończenie eksportu” w statystykach użycia zapisuje także takie przeciągnięcie, jako jedną dodatkową wartość (§1). Dla użytkowników w Brazylii dodaliśmy informacje o brazylijskiej ustawie o ochronie danych (LGPD) w wersji portugalskiej (Brazylia) i angielskiej (§11).",
+        "html": "Co się zmieniło (poprzednia wersja obowiązywała od 18 listopada 2026 r.): Na iPadzie można teraz przeciągnąć wynik do innej aplikacji; dlatego „zakończenie eksportu” w statystykach użycia zapisuje także takie przeciągnięcie, jako jedną dodatkową wartość (§1). Dla użytkowników w Brazylii dodaliśmy informacje o brazylijskiej ustawie o ochronie danych (LGPD) w wersji portugalskiej (Brazylia) i angielskiej (§11)."
       },
       {
         "type": "paragraph",
@@ -12321,6 +12321,6 @@
         "html": "Jeśli ta polityka ulegnie zmianie, najpierw aktualizujemy politykę pod jej publicznym adresem internetowym, a następnie uwzględniamy zmianę w następnej aktualizacji aplikacji. Zmiany i nową datę wejścia w życie podajemy na początku polityki, a zmiany obowiązują od tej daty. Jeśli zmieni się to, co wysyłamy poza urządzenie (statystyki użycia i reklamy), w tym co jest wysyłane, w jakim celu, kto to otrzymuje, jak długo jest przechowywane lub jak odmówić, albo jeśli zaczniemy wysyłać więcej, najpierw aktualizujemy tę politykę, a potem wspominamy o tym także w informacjach o tej aktualizacji aplikacji. W przypadku funkcji, których użycie wymaga dotknięcia, takich jak reklamy, przed dotknięciem nic w związku z daną funkcją nie jest wysyłane."
       }
     ],
-    "source_text_sha256": "592120da4fc5f10a272099a24067e5ea0e26c0d3d6bc07f44c79086b767dcbd0"
+    "source_text_sha256": "65713c4184e382881f51152d44f85d778831a76a80211fd00761dd9f4fe36ac8"
   }
 ]
